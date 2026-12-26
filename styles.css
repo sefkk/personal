@@ -530,8 +530,8 @@ body {
     .timeline-item--right .timeline-content {
         grid-column: 1;
         text-align: left;
-        padding-left: 0;
-        padding-right: 0;
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
     }
 
     .timeline-dot {
@@ -1955,4 +1955,9 @@ body {
 .loading.loaded {
     opacity: 1;
     transform: translateY(0);
+}
+
+/* Timeline cards slide in from the side; keep them from widening the page on phones */
+.experience {
+    overflow-x: clip;
 }
